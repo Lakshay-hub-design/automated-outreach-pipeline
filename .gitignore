@@ -1,0 +1,5 @@
+node_modules
+.env
+
+src/output/leads.json
+src/output/report.json
